@@ -35,6 +35,14 @@
     .page{width:min(1044px,100%);margin:0 auto;background:var(--paper);box-shadow:0 0 60px #000}
     .hero{margin:0;line-height:0;background:#301a0d}
     .hero img{display:block;width:100%;height:auto;object-fit:contain}
+    .recap{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;padding:32px 5%}
+    .recap-photo{cursor:zoom-in}
+    .recap-photo img{display:block;width:100%;height:auto;border-radius:5px}
+    .recap h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 12px}
+    .recap p{margin:8px 0;color:var(--muted)}
+    .recap a,.recap time{color:var(--gold);text-underline-offset:4px}
+    .recap small{display:block;margin-top:14px}
+    @media(max-width:760px){.recap{grid-template-columns:1fr;gap:14px;padding:22px 20px}}
     main{max-width:820px;margin:0 auto;padding:38px 36px 70px}
     h1{margin:0 0 42px;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.25;letter-spacing:.01em}
     .lead{margin-bottom:48px}
@@ -170,6 +178,15 @@ dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dia
 <body>
   <div class="page">
 <figure class="hero"><img src="media/winter-hero-2027.webp" width="1800" height="738" fetchpriority="high" alt="Mini Jesters 2027"></figure>
+<section class="recap" id="recap-2026" aria-labelledby="recap-title">
+  <a class="recap-photo" href="2026121201.jpg"><img src="2026121201.jpg" width="1477" height="1108" alt="2026年末蹴り納めの集合写真"></a>
+  <div>
+    <h2 id="recap-title">2026年末蹴り納め</h2>
+    <time datetime="2026-12-12T13:00:00+09:00">2026年12月12日（土）13:00〜15:00</time>
+    <p>八王子・富士森の<a href="https://labola.jp/r/shop/3072/">クーバーフットサルコート</a>に集まり、フットサルで一年を締めくくりました。</p>
+    <small>参加費の目安　1,000〜1,500円（人数により変動）</small>
+  </div>
+</section>
 <div class="counter" hidden>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="green-digits" color-interpolation-filters="sRGB"><feColorMatrix values=".32 0 0 0 0  0 1 0 0 0  0 0 .55 0 0  0 0 0 1 0"/></filter></svg>
   <span>累計アクセス数</span>
@@ -233,7 +250,7 @@ dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dia
 </main><footer>© Mini Jesters 2027</footer></div><dialog><img alt=""><button>閉じる ×</button></dialog>
 <script>
 const box=document.querySelector('dialog'), big=box.querySelector('img');
-document.querySelectorAll('.years a').forEach(a=>a.onclick=e=>{e.preventDefault();big.src=a.href;big.alt=a.textContent;box.querySelector('button').textContent=a.textContent+'　閉じる ×';box.showModal()});
+document.querySelectorAll('.years a,.recap-photo').forEach(a=>a.onclick=e=>{e.preventDefault();big.src=a.href;big.alt=a.querySelector('img').alt;box.querySelector('button').textContent=(a.textContent.trim()||big.alt)+'　閉じる ×';box.showModal()});
 box.onclick=()=>box.close();
 </script></body></html>
 
