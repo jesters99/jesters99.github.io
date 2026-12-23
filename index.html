@@ -4,12 +4,12 @@
   <meta name="google-site-verification" content="ZEnnzUR2ZxgevYuu-nSQeHtUlZFdClhK8QlCcwQMUTQ" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Jesters（ジェスターズ）は1993年に始まったサッカーチームです。懐かしい仲間たちとの再会、毎年恒例の蹴り納め、歴代の集合写真や活動記録を掲載。いつまでもサッカーを楽しもう！">
+  <meta name="description" content="Jesters（ジェスターズ）は1993年9月11日に結成した社会人サッカーチームです。東京都日野市・八王子市で練習を重ね、TJKリーグで1部3位に入賞。現在はMini Jestersとして年末にフットサルを楽しんでいます。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:site_name" content="Mini Jesters">
+  <meta property="og:site_name" content="Jesters">
   <meta property="og:title" content="Jesters（ジェスターズ）｜Mini Jesters 2027">
-  <meta property="og:description" content="Jesters（ジェスターズ）は1993年に始まったサッカーチームです。懐かしい仲間たちとの再会、毎年恒例の蹴り納め、歴代の集合写真や活動記録を掲載。いつまでもサッカーを楽しもう！">
+  <meta property="og:description" content="Jesters（ジェスターズ）は1993年9月11日に結成した社会人サッカーチームです。東京都日野市・八王子市で練習を重ね、TJKリーグで1部3位に入賞。現在はMini Jestersとして年末にフットサルを楽しんでいます。">
   <meta property="og:url" content="https://jesters99.github.io/">
   <meta property="og:image" content="https://jesters99.github.io/winter-hero-2027.png">
   <meta property="og:image:type" content="image/png">
@@ -117,11 +117,59 @@
     @media print{body,.page{background:#000}.page{box-shadow:none}a{color:#fff}}
   .years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 16px}.years a{color:var(--gold);text-decoration:none;font-size:1.1rem;cursor:zoom-in}.years img{width:100%;display:block;border-radius:5px;margin-bottom:6px}.years a:focus img,.years a:hover img{outline:2px solid var(--gold)}.years a:last-child{grid-column:1/-1;max-width:500px;justify-self:center}
 @media(max-width:620px){.years{grid-template-columns:1fr}.years a:last-child{max-width:none}}
-dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dialog::backdrop{background:#000d}dialog img{display:block;max-width:88vw;max-height:76vh}dialog button{background:none;border:none;color:var(--gold);font-size:17px;padding:12px;cursor:pointer}</style>
+dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dialog::backdrop{background:#000d}dialog img{display:block;max-width:88vw;max-height:76vh}dialog button{background:none;border:none;color:var(--gold);font-size:17px;padding:12px;cursor:pointer}
+.story{margin:0;display:grid;grid-template-columns:10em 1fr;row-gap:1em}
+.story dt{color:var(--gold)}.story dd{margin:0}
+#faq details{border-top:1px solid var(--line)}
+#faq summary{cursor:pointer;padding:14px 0;color:var(--gold)}
+#faq p{font-weight:500}
+@media(max-width:620px){.story{display:block}.story dt{margin-top:16px}.story dd{margin-top:3px}}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://jesters99.github.io/#website",
+      "url": "https://jesters99.github.io/",
+      "name": "Jesters",
+      "alternateName": [
+        "ジェスターズ",
+        "Mini Jesters"
+      ],
+      "inLanguage": "ja",
+      "about": {
+        "@id": "https://jesters99.github.io/#team"
+      }
+    },
+    {
+      "@type": "SportsTeam",
+      "@id": "https://jesters99.github.io/#team",
+      "name": "Jesters",
+      "alternateName": "ジェスターズ",
+      "url": "https://jesters99.github.io/",
+      "foundingDate": "1993-09-11",
+      "sport": [
+        "サッカー",
+        "フットサル"
+      ],
+      "description": "Jesters（ジェスターズ）は1993年9月11日に結成した社会人サッカーチームです。東京都日野市・八王子市で練習を重ね、TJKリーグで1部3位に入賞。現在はMini Jestersとして年末にフットサルを楽しんでいます。",
+      "image": {
+        "@id": "https://jesters99.github.io/#photo"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://jesters99.github.io/#photo",
+      "contentUrl": "https://jesters99.github.io/jes20251213-1.jpg",
+      "caption": "2025年12月の蹴り納め集合写真"
+    }
+  ]
+}</script>
 </head>
 <body>
   <div class="page">
-<figure class="hero"><img src="winter-hero-2027.png" alt="Mini Jesters 2027"></figure>
+<figure class="hero"><img src="media/winter-hero-2027.webp" width="1800" height="738" fetchpriority="high" alt="Mini Jesters 2027"></figure>
 <div class="counter" hidden>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="green-digits" color-interpolation-filters="sRGB"><feColorMatrix values=".32 0 0 0 0  0 1 0 0 0  0 0 .55 0 0  0 0 0 1 0"/></filter></svg>
   <span>累計アクセス数</span>
@@ -140,18 +188,39 @@ dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dia
 <p>久しぶりの人も、今も毎週蹴っている人も、大歓迎です。懐かしい仲間と、笑いながらボールを追いかけましょう！</p>
 <div class="buttons"><a class="button" href="#years">歴代の集合写真</a><a class="button" href="history.html">これまでの活動を見る →</a></div>
 </div>
+<section id="team">
+<h2 class="section-title">Jestersとは</h2>
+<p>Jesters（ジェスターズ）は、1993年9月11日に結成した社会人サッカーチームです。東京都日野市や八王子市で練習し、月に一度、TJKリーグの試合に臨んでいました。</p>
+<p>今は、集まれる仲間とその友人たちで「Mini Jesters」として活動しています。年末にフットサルでひと汗かいて、みんなで一杯。そんな集まりを、これからはもう少し増やしたいと思っています。</p>
+</section>
+<section id="story">
+<h2 class="section-title">Jestersの歩み</h2>
+<dl class="story">
+<dt>1993年9月11日</dt><dd>Jesters結成。日野・八王子を中心に活動。</dd>
+<dt>TJKリーグ時代</dt><dd>3部からスタートし、2部、1部へと昇格。最高成績は<strong>1部3位</strong>でした。</dd>
+<dt>フットサルへ</dt><dd>TJKのフットサルリーグに参加。メンバーが40代になる頃から、集まる機会が少しずつ減っていきました。</dd>
+<dt>現在</dt><dd>年に一度、年末の蹴り納めが仲間と再会する恒例の機会になっています。</dd>
+</dl>
+</section>
 <section id="years" style="scroll-margin-top:12px">
 <h2 class="section-title">歴代の蹴り納め <span class="accent">集合写真</span></h2>
 <p style="color:var(--muted)">2015年から2025年までの9年分。写真を押すと拡大できます。</p>
-<div class="years"><a href='jes20251213-1.jpg'><img src='jes20251213-1.jpg' alt='2025年12月の集合写真'><span>2025年 12月</span></a>
-<a href='jes202312.jpg'><img src='jes202312.jpg' alt='2023年12月の集合写真'><span>2023年 12月</span></a>
-<a href='jes202212.jpg'><img src='jes202212.jpg' alt='2022年12月の集合写真'><span>2022年 12月</span></a>
-<a href='jes202112.jpg'><img src='jes202112.jpg' alt='2021年12月の集合写真'><span>2021年 12月</span></a>
-<a href='jes202012.jpg'><img src='jes202012.jpg' alt='2020年12月の集合写真'><span>2020年 12月</span></a>
-<a href='jes201912.jpg'><img src='jes201912.jpg' alt='2019年12月の集合写真'><span>2019年 12月</span></a>
-<a href='jes201812.jpg'><img src='jes201812.jpg' alt='2018年12月の集合写真'><span>2018年 12月</span></a>
-<a href='jes201612.jpg'><img src='jes201612.jpg' alt='2016年12月の集合写真'><span>2016年 12月</span></a>
-<a href='jes201512.jpg'><img src='jes201512.jpg' alt='2015年12月の集合写真'><span>2015年 12月</span></a></div></section><div class="buttons"><a class="button" href="history.html">これまでの活動 →</a><a class="button" href="personal.html">個人的な活動 →</a><a class="button" href="jespage.html" rel="nofollow">懐かしのJesPage（1997〜2001年） →</a></div>
+<div class="years"><a href='jes20251213-1.jpg'><img src="media/jes20251213-1.webp" width="960" height="720" loading="lazy" alt='2025年12月の集合写真'><span>2025年 12月</span></a>
+<a href='jes202312.jpg'><img src="media/jes202312.webp" width="960" height="720" loading="lazy" alt='2023年12月の集合写真'><span>2023年 12月</span></a>
+<a href='jes202212.jpg'><img src="media/jes202212.webp" width="960" height="720" loading="lazy" alt='2022年12月の集合写真'><span>2022年 12月</span></a>
+<a href='jes202112.jpg'><img src="media/jes202112.webp" width="960" height="720" loading="lazy" alt='2021年12月の集合写真'><span>2021年 12月</span></a>
+<a href='jes202012.jpg'><img src="media/jes202012.webp" width="960" height="720" loading="lazy" alt='2020年12月の集合写真'><span>2020年 12月</span></a>
+<a href='jes201912.jpg'><img src="jes201912.jpg" width="960" height="720" loading="lazy" alt='2019年12月の集合写真'><span>2019年 12月</span></a>
+<a href='jes201812.jpg'><img src="media/jes201812.webp" width="960" height="720" loading="lazy" alt='2018年12月の集合写真'><span>2018年 12月</span></a>
+<a href='jes201612.jpg'><img src="jes201612.jpg" width="730" height="548" loading="lazy" alt='2016年12月の集合写真'><span>2016年 12月</span></a>
+<a href='jes201512.jpg'><img src="media/jes201512.webp" width="960" height="720" loading="lazy" alt='2015年12月の集合写真'><span>2015年 12月</span></a></div></section><div class="buttons"><a class="button" href="history.html">これまでの活動 →</a><a class="button" href="personal.html">個人的な活動 →</a><a class="button" href="jespage.html" rel="nofollow">懐かしのJesPage（1997〜2001年） →</a></div>
+<section id="faq">
+<h2 class="section-title">よくある質問</h2>
+<details><summary>Jestersは会社のチームですか？</summary><p>コニカミノルタの社員が中心ですが、会社の公式チームではありません。仕事上の上下関係もなく、仲間同士で楽しんでいます。</p></details>
+<details><summary>Mini Jestersの「Mini」にはどんな意味がありますか？</summary><p>その日に参加できる人が少人数で集まることから「Mini」と呼んでいます。固定メンバーはおらず、仲間の知り合いも参加しています。</p></details>
+<details><summary>どのくらいの年齢の人が参加していますか？</summary><p>2026年時点で、メンバーの平均年齢はおよそ58〜60歳です。</p></details>
+<details><summary>次の蹴り納めについて問い合わせるには？</summary><p>下の「チーム代表への連絡」を押すと、メール作成画面が開きます。参加についてもお気軽にご相談ください。</p></details>
+</section>
 <section class="team-contact" aria-labelledby="contact-heading">
   <img src="team-owner.png" width="300" height="228" alt="旧JesPageのオーナールームに掲載されたチーム代表の写真" loading="lazy">
   <div>
