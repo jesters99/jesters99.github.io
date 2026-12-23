@@ -6,6 +6,8 @@
   <meta name="description" content="Mini Jesters 2027 歴代の蹴り納め集合写真と活動記録">
   <title>Mini Jesters 2027</title>
   <style>
+    .counter:not([hidden]){display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 0;border-bottom:1px solid #342d27;color:#dfd6cc;font-size:14px;letter-spacing:.08em}
+    .counter img{display:block;border:1px solid #41644c;border-radius:4px;filter:url(#green-digits)}
     :root{--bg:#050505;--paper:#0b0b0b;--text:#fff;--muted:#d8d2cb;--orange:#f39a48;--gold:#ffd07a;--line:#4a4037;--green:#98bd75}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -100,6 +102,18 @@ dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dia
 <body>
   <div class="page">
 <figure class="hero"><img src="winter-hero-2027.png" alt="Mini Jesters 2027"></figure>
+<div class="counter" hidden>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="green-digits" color-interpolation-filters="sRGB"><feColorMatrix values=".32 0 0 0 0  0 1 0 0 0  0 0 .55 0 0  0 0 0 1 0"/></filter></svg>
+  <span>累計アクセス数</span>
+  <img alt="トップページの累計アクセス数" height="30" referrerpolicy="no-referrer">
+</div>
+<script>
+  if (location.hostname === 'jesters99.github.io') {
+    const badge = document.querySelector('.counter img');
+    badge.onload = () => { badge.parentElement.hidden = false; };
+    badge.src = 'https://hits.sh/jesters99.github.io.svg?style=flat-square&label=TOTAL&labelColor=19251e&color=050905';
+  }
+</script>
 <main>
 <div class="lead" style="margin-bottom:8px">
 <h1 style="margin-bottom:20px">またみんなで、ボールを蹴りませんか？</h1>
