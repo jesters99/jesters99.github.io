@@ -18,6 +18,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Mini Jesters 2027</title>
   <style>
+    .team-contact{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:36px;border-top:1px solid var(--line);padding-bottom:0}
+    .team-contact img{width:210px;max-width:100%;height:auto;border-radius:6px}
+    .team-contact h2{font-size:1.3rem;margin:0 0 6px}
+    .team-contact a{color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
+    .team-contact a:hover{color:white}
+    @media(max-width:650px){.team-contact{justify-content:center;text-align:center;gap:14px}}
     .counter:not([hidden]){display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 0;border-bottom:1px solid #342d27;color:#dfd6cc;font-size:14px;letter-spacing:.08em}
     .counter img{display:block;border:1px solid #41644c;border-radius:4px;filter:url(#green-digits)}
     :root{--bg:#050505;--paper:#0b0b0b;--text:#fff;--muted:#d8d2cb;--orange:#f39a48;--gold:#ffd07a;--line:#4a4037;--green:#98bd75}
@@ -144,6 +150,13 @@ dialog{background:#131313;color:#fff;border:0;padding:12px;text-align:center}dia
 <a href='jes201812.jpg'><img src='jes201812.jpg' alt='2018年12月の集合写真'><span>2018年 12月</span></a>
 <a href='jes201612.jpg'><img src='jes201612.jpg' alt='2016年12月の集合写真'><span>2016年 12月</span></a>
 <a href='jes201512.jpg'><img src='jes201512.jpg' alt='2015年12月の集合写真'><span>2015年 12月</span></a></div></section><div class="buttons"><a class="button" href="history.html">これまでの活動 →</a><a class="button" href="personal.html">個人的な活動 →</a><a class="button" href="jespage.html">懐かしのJesPage（1997〜2001年） →</a></div>
+<section class="team-contact" aria-labelledby="contact-heading">
+  <img src="team-owner.png" width="300" height="228" alt="旧JesPageのオーナールームに掲載されたチーム代表の写真" loading="lazy">
+  <div>
+    <h2 id="contact-heading">チーム代表への連絡</h2>
+    <a href="mailto:janfranco99@sand.ocn.ne.jp">janfranco99@sand.ocn.ne.jp</a>
+  </div>
+</section>
 </main><footer>© Mini Jesters 2027</footer></div><dialog><img alt=""><button>閉じる ×</button></dialog>
 <script>
 const box=document.querySelector('dialog'), big=box.querySelector('img');
